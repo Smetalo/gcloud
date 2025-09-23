@@ -22,11 +22,11 @@ environment using the gcloud CLI. With the gcloud MCP server you can:
     version 20 or higher
 -   [gcloud CLI](https://cloud.google.com/sdk/docs/install)
 
-## ✨ Set up your MCP server
+## ✨ Install the Extension
 
 ### Gemini CLI and Gemini Code Assist
 
-To integrate MCP servers with Gemini CLI or Gemini Code Assist, run the setup
+To integrate this extension with Gemini CLI or Gemini Code Assist, run the setup
 command below. This will install the MCP server as a
 [Gemini CLI extension](https://github.com/google-gemini/gemini-cli/blob/main/docs/extension.md)
 for the current user, making it available for all your projects. Refer to 
